@@ -89,7 +89,6 @@
 <table align="center">
   <tr><td align="center"><img src="assets/gifs/typing.gif" height="44"/></td><td><b>Currently:</b> vibe coding things that probably shouldn't work on a Mac, but do</td></tr>
   <tr><td align="center"><img src="assets/gifs/soldier.gif" height="44"/></td><td><b>Playing:</b> Warzone and Call of Duty on Xbox</td></tr>
-  <tr><td align="center"><img src="assets/gifs/camera.gif" height="44"/></td><td><b>Shooting:</b> Sony FX3</td></tr>
   <tr><td align="center"><img src="assets/gifs/shuttle.gif" height="44"/></td><td><b>Watching:</b> NASA launches, at full volume</td></tr>
   <tr><td align="center"><img src="assets/gifs/ufo-small.gif" height="44"/></td><td><b>Believes:</b> the truth is out there</td></tr>
 </table>
